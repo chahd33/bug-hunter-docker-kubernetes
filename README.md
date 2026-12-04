@@ -132,7 +132,7 @@ docker ps
 ### 5. Arrêter le conteneur
 
 ```bash
-docker stop bug-hunter
+docker stop bug-hunter-container
 ```
 
 ## 📦 Publication sur Docker Hub
