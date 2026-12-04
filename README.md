@@ -112,7 +112,7 @@ docker build -t bug-hunter:1.0 .
 ### 2. Créer et démarrer un conteneur
 
 ```bash
-docker run -d -p 8080:80 --name bug-hunter bug-hunter:1.0
+docker run -d -p 8080:80 --name bug-hunter-container bug-hunter:1.0
 ```
 
 ### 3. Accéder à l'application
@@ -139,18 +139,18 @@ docker stop bug-hunter
 
 L'image Docker de l'application est publiée sur Docker Hub.
 
-**Lien Docker Hub :** [Ajouter le lien de ton image Docker Hub]
+**Lien Docker Hub :** https://hub.docker.com/repository/docker/chahd2006/bug-hunter
 
 Pour télécharger l'image :
 
 ```bash
-docker pull NOM_UTILISATEUR/bug-hunter:1.0
+docker pull chahd2006/bug-hunter:1.0
 ```
 
 Pour lancer un conteneur à partir de cette image :
 
 ```bash
-docker run -d -p 8080:80 NOM_UTILISATEUR/bug-hunter:1.0
+docker run -d -p 8080:80 chahd2006/bug-hunter:1.0
 ```
 
 ## ☸️ Déploiement avec Kubernetes
