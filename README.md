@@ -54,6 +54,7 @@ bug-hunter/
 │
 ├── Dockerfile
 ├── .dockerignore
+├── .gitignore
 ├── package.json
 ├── package-lock.json
 ├── index.html
