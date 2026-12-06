@@ -59,6 +59,8 @@ bug-hunter/
 ├── package-lock.json
 ├── index.html
 └── README.md
+└── Guide_Docker_Kubernetes_Killercoda.pdf
+
 ```
 
 ## 💻 Installation et exécution en local
